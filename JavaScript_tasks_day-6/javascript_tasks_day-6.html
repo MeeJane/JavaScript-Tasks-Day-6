@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Tasks Day-6</title>
+</head>
+
+<body>
+    <!--Task-1-->
+    <h4>1.Create an array of 5 student names. </h4>
+    <script>
+        let students = ["Arun", "Divya", "Karthik", "Meena", "Vijay"];
+        document.write("An array of 5 students : ", students);
+
+    </script>
+
+    <!-- Task-2 -->
+    <h4>2.Add a new student name to the array using push(). </h4>
+    <script>
+        students.push("Ahamed");
+        document.write("An array of new list of students : ", students);
+
+    </script>
+
+    <!-- Task-3 -->
+    <h4>3.Remove the last student using pop(). </h4>
+    <script>
+        students.pop();
+        document.write("An array of list of students_removed : ", students);
+
+    </script>
+
+
+    <!-- Task-4 -->
+    <h4>4.Use map() to convert all names to uppercase. </h4>
+    <script>
+        let capital_names = students.map(
+            function (name) {
+                return name.toUpperCase();
+            }
+        )
+        document.write(capital_names);
+
+
+    </script>
+
+
+    <!-- Task-5 -->
+    <h4>5.Use filter() to get students whose names start with "A". </h4>
+    <script>
+        let student_list = ["Arun", "Divya", "Anitha", "Karthik", "Ahamed", "Meena"];
+        let stud_startwith_A = student_list.filter(
+            function (name) {
+                return name.startsWith("A")
+            }
+        )
+        document.write(stud_startwith_A);
+    </script>
+
+
+    <!-- Task-6 -->
+    <h4>6.Use forEach() to print each student name. </h4>
+    <script>
+        student_list.forEach(
+            function (name) {
+                document.write(name, "<br>");
+            }
+        )
+
+    </script>
+
+
+    <!-- Task-7 -->
+    <h4>7.Create an object for a book with properties (title, author, price). </h4>
+    <script>
+        let book = {
+            title: "The Alchemist",
+            author: "Paulo Coelho",
+            price: 399
+        };
+        document.write(book.title, "<br>");
+        document.write(book.author, "<br>");
+        document.write(book.price, "<br>");      
+    </script>
+
+
+    <!-- Task-8 -->
+    <h4>8.Use Object.keys() to get all book properties. </h4>
+    <script>
+        document.write(Object.keys(book));
+
+    </script>
+
+
+    <!-- Task-9 -->
+    <h4>9.Use Object.values() to get all book values.</h4>
+
+    <script>
+        document.write(Object.values(book));
+
+
+    </script>
+
+
+    <!-- Task-10 -->
+    <h4>10.Add a new property genre to the book object. </h4>
+    <script>
+        book.genre = "Fiction";
+        document.write(Object.keys(book), "<br>");
+        document.write(Object.values(book), "<br>");
+
+
+    </script>
+
+
+    <!-- Task-11 -->
+    <h4>11.Use delete to remove price from the book.</h4>
+    <script>
+        delete book.price;
+        document.write(Object.keys(book), "<br>");
+        document.write(Object.values(book), "<br>");
+
+
+
+    </script>
+
+
+    <!-- Task-12 -->
+    <h4>12.Merge a publisher object into the book object.</h4>
+    <script>
+        let publisher = {
+            publisher: "HarperCollins"
+        };
+        Object.assign(book,publisher);
+        console.log(book);
+        console.log(publisher);
+        document.write("book-object:",Object.values(book), "<br>");
+        document.write("publisher-object:",Object.values(publisher), "<br>");
+    </script>
+
+
+    <!-- Task-13 -->
+    <h4>13.Convert the book object into an array of key-value pairs using  Object.entries().</h4>
+    <script>
+        array_book = Object.entries(book);
+        console.log(array_book);
+        document.write(array_book);
+
+
+    </script>
+
+
+    <!-- Task-14 -->
+    <h4>14.Create an array of 10 numbers and print only the odd numbers using filter()</h4>
+    <script>
+        let array = [];
+        for(let i = 1; i<= 10;i++){
+            let n = i*3;
+            array.push(n);
+        }
+
+        console.log(array);
+        let odd_array = array.filter(
+            function(num){
+                return num %2 !=0;
+                
+            }
+        )
+        console.log(odd_array);
+
+        document.write("Original array :",array,"<br>");
+        document.write("Odd_array :",odd_array,"<br>");
+
+    </script>
+
+
+    <!-- Task-15 -->
+    <h4>15.Sort an array of student scores in descending order using sort()</h4>
+    <script>
+        let scores = [85, 92, 74, 60, 98, 88];
+        document.write("Actual list of  Scores : ",scores,"<br>");
+        let desc_scores = scores.sort(
+            function(m1,m2){
+            return m2-m1;
+            }
+        )
+        console.log(desc_scores);
+
+        document.write("Sorted Scores : ",desc_scores,"<br>");
+
+
+    </script>
+
+
+   
+</body>
+
+</html>
